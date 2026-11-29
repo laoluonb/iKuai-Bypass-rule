@@ -273,7 +273,6 @@ steamcommunity.com
 steamgames.com
 steampipe.akamaized.net
 steampowered.com
-steamserver.net
 steamstat.us
 steamstatic.com
 steamstore-a.akamaihd.net

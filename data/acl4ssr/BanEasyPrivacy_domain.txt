@@ -141,6 +141,7 @@
 6dp0i7.ru
 6nwp0r33a71m.app.dev.cardahealth.com
 6pal.consobaby.com
+6s83mz9kbtrj.com
 6swu.cpa-france.org
 6ynyejkv0j1s.app.tapmyback.com
 704g8xh7qfzx.www.intercity.technology
@@ -3890,6 +3891,7 @@ a8wristcut.ike-sunshine.co.jp
 a8x.piece-kaitori.jp
 a9643.actonservice.com
 a9d8e7b6i5s.andgino.jp
+a9f3k7z2m1.com
 aa-aem.hamamatsu.com
 aa-metrics.aircard.jp
 aa-metrics.airpayment.jp
@@ -4529,7 +4531,6 @@ adhudg.nec-lavie.jp
 adi.ni.com
 aditude.cloud
 adixkr.culturekings.com.au
-adl.bankofthewest.com
 adl.kkguan.com
 adlc-exchange.toast.com
 adless.io
@@ -4759,6 +4760,7 @@ affiliate.logitravel.com
 affiliate.ouchi.coop
 affiliate.petitwedding.com
 affiliate.rise-jms.jp
+affiliates.purevpn.com
 afhjxb.flaconi.de
 afhleads.keurig.ca
 afi.biyou.web-marketing.ai
@@ -5094,7 +5096,6 @@ analytics.animexx.de
 analytics.api.justeattakeaway.com
 analytics.apnewsregistry.com
 analytics.app.funnelish.com
-analytics.archive.org
 analytics.argeton.com
 analytics.arunraghavan.net
 analytics.asml.com
@@ -5472,6 +5473,7 @@ analytics.sayprimer.com
 analytics.scorpion.co
 analytics.seagate.com
 analytics.shareaholic.com
+analytics.shelbyklein.com
 analytics.shop.hisense.com
 analytics.shopncaasports.com
 analytics.shorte.st
@@ -6883,6 +6885,7 @@ ateveq.street-beat.ru
 atgt.grafana.com
 atgtfj.bettermusic.com.au
 athena-event-provider.n11.com
+athena.archive.org
 athl.lsusports.net
 athlete.uninterrupted.com
 ati-a1.946d001b783803c1.xhst.bbci.co.uk
@@ -7133,6 +7136,7 @@ axp.yourbigsky.com
 axp.yourcentralvalley.com
 axp.yourerie.com
 axpjcp.tennis-point.co.uk
+ayc0zsm69431gfebd.info.com
 aydtkb.pikabu.ru
 aygccr.eonet.jp
 ayleaf.petersofkensington.com.au
@@ -7934,6 +7938,7 @@ byjpsr.bobags.com.br
 bykwtf.victoriassecret.ae
 byqdtp.interpark.com
 bysfnu.bodeboca.com
+bytes.media
 byxcbk.ipekevi.com
 bzaxgk.ecctur.com
 bzcuta.titleboxing.com
@@ -8183,22 +8188,17 @@ cdn-eu.usefathom.com
 cdn-rum.ngenix.net
 cdn-vitals.com
 cdn.9gtb.com
-cdn.a9f3k7z2m1.com
 cdn.arcstudiopro.com
 cdn.dfsdk.com
 cdn.ltba.io
-cdn.m2z7r9k4p1.com
 cdn.net.dz.jumia.com
 cdn.net.elogia.net
 cdn.polarbyte.com
 cdn.prod.euid.eu
-cdn.q4x8n6b2t5.com
 cdn.ravm.tv
 cdn.seonintelligence.com
 cdn.sy-d.io
-cdn.t2037ulzqct5.com
 cdn.visits.dqapis.com
-cdn.x7k9m2q4z8r1.com
 cdn1.skrill.com
 cdn7.baunetz.de
 cdnhst.xyz
@@ -9693,6 +9693,7 @@ data.cdnbasket.net
 data.charles-colby.com
 data.chelseafc.com
 data.circulate.com
+data.clickocean.io
 data.client-comms.nedbank.co.za
 data.cliente.clubeextra.com.br
 data.clientemais.paodeacucar.com
@@ -11407,7 +11408,6 @@ ejkmld.tradus.com
 ejlytics.editorji.com
 ejpcuw.mitsubishilaval.com
 ejrbgi.tous.com
-ek-tracker.ekitan.com
 ek8.voyage-prive.com
 ekfwof.finnishdesignshop.fi
 eklexu.kibuba.com
@@ -12702,6 +12702,7 @@ financialservices.teranet.ca
 find.api.micloud.xiaomi.net.iberostar.com
 findthetruth.allergyai.com
 findyourinfluence.actonservice.com
+fingerprint.blockifyapp.com
 fingerprinter-production.herokuapp.com
 finley.fecinc.com
 finley.finleyusa.com
@@ -12868,7 +12869,11 @@ fp.measure.office.com
 fp.uncensored.com
 fpa-cdn.adweek.com
 fpa-cdn.arstechnica.com
+fpa-cdn.nbcnews.com
+fpa-cdn.today.com
+fpa-events.nbcnews.com
 fpa-events.theintercept.com
+fpa-events.today.com
 fpadga.mcruises.ru
 fpapi.io
 fpaudience.com
@@ -14126,6 +14131,7 @@ gtgvze.chintai.net
 gtm.diamond.jp
 gtm.lercio.it
 gtm.mandesager.dk
+gtm.mozilla.org
 gtm.wise.com
 gtm.xtb.com
 gtmfsstatic.getgoogletagmanager.com
@@ -16112,6 +16118,7 @@ ingest.in.signoz.cloud
 ingest.make.rvapps.io
 ingest.make.rvohealth.com
 ingest.promptwatch.com
+ingest.t3.codes
 ingesteer.services-prod.nsvcs.net
 ingredients.firmenich.com
 ingress.linktr.ee
@@ -16148,6 +16155,7 @@ insight.redflashgroup.com
 insight.velocify.com
 insight.wittkieffer.com
 insights-mxp-cdn.coursecareers.com
+insights-tag.convertkit.com
 insights.53.com
 insights.academy.com
 insights.affilimate.com
@@ -16722,6 +16730,7 @@ jyyqzt.sledstore.se
 jyyzvb.careerindex.jp
 jzauch.motostorm.it
 jzgfhr.nordicnest.com
+jzkdrpijw30voy0.club
 jzoxch.menswearhouse.com
 jzprtb.1stdibs.com
 jzq915.playmobil.com
@@ -18672,6 +18681,7 @@ m.wishmindr.com
 m1.stadiumgoods.com
 m2.washmen.com
 m2t.actonservice.com
+m2z7r9k4p1.com
 m3ds.subarumetropolitain.com
 m3uef4b38brmbntdzx.franchiseplus.nl
 m4zoxtrcea1k.controlconceptsusa.com
@@ -22362,6 +22372,7 @@ monitor.channel4.com
 monitor.ebay.com
 monitor.fraudblocker.com
 monitor.music.qq.com
+monitor.tapper.ai
 monitoring.iraiser.eu
 monorail-edge.shopifysvc.com
 monster.branch.rocks
@@ -24700,6 +24711,7 @@ q.nasdaq.com
 q.skiplino.com
 q0losid.com
 q4l5gz6lqog6.www.eventus.io
+q4x8n6b2t5.com
 q777.sfchronicle.com
 q88.actonservice.com
 qa-branch-app.liketoknow.it
@@ -24918,6 +24930,7 @@ r.intimately.us
 r.jakuli.com
 r.kleertjes.com
 r.lafamo.com
+r.lr-hv-in.com
 r.morons.us
 r.niwepa.com
 r.onmyway.com
@@ -27330,6 +27343,7 @@ sinceregarden.sincere-garden.jp
 sinfo.awrostamani.com
 sinfo.dtcidev.co
 singleplatform.actonservice.com
+sink.archive.org
 sink.gw.booking.com
 sinkou.tireshop.com.br
 sinmo.chasecenter.com
@@ -33613,6 +33627,7 @@ t2.aboutyou.de
 t2.click.subway.com
 t2.hulu.com
 t2.t2b.click
+t2037ulzqct5.com
 t3e.firstchoice.co.uk
 t4e.sainsburys.co.uk
 t570.wiltonbulletin.com
@@ -34298,6 +34313,7 @@ timing.whenandhowagency.com
 timit.mno.link
 tioztp.unisportstore.nl
 tippcom01.tipp24.com
+tips.delt.io
 tipstats.onepagelove.com
 tirandoalmedio.net.anwalt.de
 titanprod.narvar.com
@@ -37572,6 +37588,7 @@ uni.okane-reco-plus.com
 uni7.uniplaces.com
 unifiedwfo.verintsystemsinc.com
 unifilabs.actonservice.com
+uniqueness.greenmangaming.com
 unitedautocredit.actonservice.com
 units.knotch.it
 unitusccu.actonservice.com
@@ -38891,6 +38908,7 @@ wiz.sncf-connect.com
 wjssvg.descentekorea.co.kr
 wjtekf.vidaxl.bg
 wjzyrk.magiclife.com
+wkbrs1.tingyun.com
 wklwyt.springer.com
 wknd.ai
 wkpjgh.toysrus.pt
@@ -39777,6 +39795,7 @@ x.gldn.io
 x.timesunion.com
 x.weather.com
 x.xtar.io
+x7k9m2q4z8r1.com
 x88s.pandasuite.io
 x9.shinobi.jp
 xaguwy.thomas-muenz.ru

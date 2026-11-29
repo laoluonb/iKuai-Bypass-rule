@@ -395,7 +395,7 @@
       "source": "BanAD.list",
       "domain_output": "data/acl4ssr/BanAD_domain.txt",
       "isp_output": null,
-      "domains": 566,
+      "domains": 565,
       "ips": 0,
       "skipped": 36
     },
@@ -403,7 +403,7 @@
       "source": "BanEasyList.list",
       "domain_output": "data/acl4ssr/BanEasyList_domain.txt",
       "isp_output": "data/acl4ssr/BanEasyList_isp.txt",
-      "domains": 43437,
+      "domains": 44059,
       "ips": 104,
       "skipped": 6
     },
@@ -411,7 +411,7 @@
       "source": "BanEasyListChina.list",
       "domain_output": "data/acl4ssr/BanEasyListChina_domain.txt",
       "isp_output": "data/acl4ssr/BanEasyListChina_isp.txt",
-      "domains": 5504,
+      "domains": 5571,
       "ips": 5,
       "skipped": 6
     },
@@ -419,7 +419,7 @@
       "source": "BanEasyPrivacy.list",
       "domain_output": "data/acl4ssr/BanEasyPrivacy_domain.txt",
       "isp_output": "data/acl4ssr/BanEasyPrivacy_isp.txt",
-      "domains": 40323,
+      "domains": 40342,
       "ips": 9,
       "skipped": 6
     },
@@ -440,6 +440,14 @@
       "skipped": 2
     },
     {
+      "source": "ChinaAPP.list",
+      "domain_output": null,
+      "isp_output": null,
+      "domains": 0,
+      "ips": 0,
+      "skipped": 391
+    },
+    {
       "source": "ChinaCompanyIp.list",
       "domain_output": null,
       "isp_output": "data/acl4ssr/ChinaCompanyIp_isp.txt",
@@ -451,7 +459,7 @@
       "source": "ChinaDomain.list",
       "domain_output": "data/acl4ssr/ChinaDomain_domain.txt",
       "isp_output": "data/acl4ssr/ChinaDomain_isp.txt",
-      "domains": 605,
+      "domains": 613,
       "ips": 5,
       "skipped": 115
     },
@@ -469,7 +477,7 @@
       "isp_output": null,
       "domains": 0,
       "ips": 0,
-      "skipped": 1733
+      "skipped": 1732
     },
     {
       "source": "ChinaMedia.list",
@@ -539,7 +547,7 @@
       "source": "Providers/BanAD.yaml",
       "domain_output": "data/acl4ssr/Providers/BanAD_domain.txt",
       "isp_output": null,
-      "domains": 566,
+      "domains": 565,
       "ips": 0,
       "skipped": 37
     },
@@ -547,7 +555,7 @@
       "source": "Providers/BanEasyList.yaml",
       "domain_output": "data/acl4ssr/Providers/BanEasyList_domain.txt",
       "isp_output": "data/acl4ssr/Providers/BanEasyList_isp.txt",
-      "domains": 43437,
+      "domains": 44059,
       "ips": 104,
       "skipped": 7
     },
@@ -555,7 +563,7 @@
       "source": "Providers/BanEasyListChina.yaml",
       "domain_output": "data/acl4ssr/Providers/BanEasyListChina_domain.txt",
       "isp_output": "data/acl4ssr/Providers/BanEasyListChina_isp.txt",
-      "domains": 5504,
+      "domains": 5571,
       "ips": 5,
       "skipped": 7
     },
@@ -563,7 +571,7 @@
       "source": "Providers/BanEasyPrivacy.yaml",
       "domain_output": "data/acl4ssr/Providers/BanEasyPrivacy_domain.txt",
       "isp_output": "data/acl4ssr/Providers/BanEasyPrivacy_isp.txt",
-      "domains": 40323,
+      "domains": 40342,
       "ips": 9,
       "skipped": 7
     },
@@ -574,6 +582,14 @@
       "domains": 989,
       "ips": 19,
       "skipped": 121
+    },
+    {
+      "source": "Providers/ChinaAPP.yaml",
+      "domain_output": null,
+      "isp_output": null,
+      "domains": 0,
+      "ips": 0,
+      "skipped": 392
     },
     {
       "source": "Providers/ChinaCompanyIp.yaml",
@@ -587,7 +603,7 @@
       "source": "Providers/ChinaDomain.yaml",
       "domain_output": "data/acl4ssr/Providers/ChinaDomain_domain.txt",
       "isp_output": "data/acl4ssr/Providers/ChinaDomain_isp.txt",
-      "domains": 605,
+      "domains": 613,
       "ips": 5,
       "skipped": 116
     },
@@ -605,7 +621,7 @@
       "isp_output": null,
       "domains": 0,
       "ips": 0,
-      "skipped": 1734
+      "skipped": 1733
     },
     {
       "source": "Providers/ChinaMedia.yaml",
@@ -651,7 +667,7 @@
       "source": "Providers/ProxyLite.yaml",
       "domain_output": "data/acl4ssr/Providers/ProxyLite_domain.txt",
       "isp_output": "data/acl4ssr/Providers/ProxyLite_isp.txt",
-      "domains": 353,
+      "domains": 352,
       "ips": 80,
       "skipped": 116
     },
@@ -659,7 +675,7 @@
       "source": "Providers/ProxyMedia.yaml",
       "domain_output": "data/acl4ssr/Providers/ProxyMedia_domain.txt",
       "isp_output": "data/acl4ssr/Providers/ProxyMedia_isp.txt",
-      "domains": 259,
+      "domains": 260,
       "ips": 18,
       "skipped": 121
     },
@@ -683,7 +699,7 @@
       "source": "Providers/Ruleset/AccelerateDirectSites.yaml",
       "domain_output": "data/acl4ssr/Providers/Ruleset/AccelerateDirectSites_domain.txt",
       "isp_output": null,
-      "domains": 245,
+      "domains": 251,
       "ips": 0,
       "skipped": 3
     },
@@ -716,7 +732,7 @@
       "domain_output": null,
       "isp_output": "data/acl4ssr/Providers/Ruleset/AmazonIp_isp.txt",
       "domains": 0,
-      "ips": 1754,
+      "ips": 1757,
       "skipped": 3
     },
     {
@@ -1443,7 +1459,7 @@
       "source": "Providers/Ruleset/SoundCloud.yaml",
       "domain_output": "data/acl4ssr/Providers/Ruleset/SoundCloud_domain.txt",
       "isp_output": null,
-      "domains": 3,
+      "domains": 4,
       "ips": 0,
       "skipped": 3
     },
@@ -1467,7 +1483,7 @@
       "source": "Providers/Ruleset/Steam.yaml",
       "domain_output": "data/acl4ssr/Providers/Ruleset/Steam_domain.txt",
       "isp_output": null,
-      "domains": 18,
+      "domains": 17,
       "ips": 0,
       "skipped": 3
     },
@@ -1539,7 +1555,7 @@
       "source": "Providers/Ruleset/Tencent.yaml",
       "domain_output": "data/acl4ssr/Providers/Ruleset/Tencent_domain.txt",
       "isp_output": null,
-      "domains": 19,
+      "domains": 20,
       "ips": 0,
       "skipped": 3
     },
@@ -1715,7 +1731,7 @@
       "source": "ProxyGFWlist.list",
       "domain_output": "data/acl4ssr/ProxyGFWlist_domain.txt",
       "isp_output": "data/acl4ssr/ProxyGFWlist_isp.txt",
-      "domains": 7119,
+      "domains": 7122,
       "ips": 80,
       "skipped": 116
     },
@@ -1723,7 +1739,7 @@
       "source": "ProxyLite.list",
       "domain_output": "data/acl4ssr/ProxyLite_domain.txt",
       "isp_output": "data/acl4ssr/ProxyLite_isp.txt",
-      "domains": 353,
+      "domains": 352,
       "ips": 80,
       "skipped": 115
     },
@@ -1731,7 +1747,7 @@
       "source": "ProxyMedia.list",
       "domain_output": "data/acl4ssr/ProxyMedia_domain.txt",
       "isp_output": "data/acl4ssr/ProxyMedia_isp.txt",
-      "domains": 259,
+      "domains": 260,
       "ips": 18,
       "skipped": 120
     },
@@ -1787,7 +1803,7 @@
       "source": "Ruleset/AccelerateDirectSites.list",
       "domain_output": "data/acl4ssr/Ruleset/AccelerateDirectSites_domain.txt",
       "isp_output": null,
-      "domains": 245,
+      "domains": 251,
       "ips": 0,
       "skipped": 2
     },
@@ -1828,7 +1844,7 @@
       "domain_output": null,
       "isp_output": "data/acl4ssr/Ruleset/AmazonIp_isp.txt",
       "domains": 0,
-      "ips": 1754,
+      "ips": 1757,
       "skipped": 2
     },
     {
@@ -2731,7 +2747,7 @@
       "source": "Ruleset/SoundCloud.list",
       "domain_output": "data/acl4ssr/Ruleset/SoundCloud_domain.txt",
       "isp_output": null,
-      "domains": 3,
+      "domains": 4,
       "ips": 0,
       "skipped": 2
     },
@@ -2755,7 +2771,7 @@
       "source": "Ruleset/Steam.list",
       "domain_output": "data/acl4ssr/Ruleset/Steam_domain.txt",
       "isp_output": null,
-      "domains": 18,
+      "domains": 17,
       "ips": 0,
       "skipped": 2
     },
@@ -2763,7 +2779,7 @@
       "source": "Ruleset/SteamCN.list",
       "domain_output": "data/acl4ssr/Ruleset/SteamCN_domain.txt",
       "isp_output": null,
-      "domains": 16,
+      "domains": 17,
       "ips": 0,
       "skipped": 2
     },
@@ -2827,7 +2843,7 @@
       "source": "Ruleset/Tencent.list",
       "domain_output": "data/acl4ssr/Ruleset/Tencent_domain.txt",
       "isp_output": null,
-      "domains": 19,
+      "domains": 20,
       "ips": 0,
       "skipped": 2
     },
@@ -3032,6 +3048,6 @@
       "skipped": 0
     }
   ],
-  "merged_domains": 99851,
-  "merged_ips": 10558
+  "merged_domains": 100570,
+  "merged_ips": 10561
 }

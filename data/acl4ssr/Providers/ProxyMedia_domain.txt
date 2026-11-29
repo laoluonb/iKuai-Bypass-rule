@@ -217,6 +217,7 @@ seattlespheres.com
 sentry.io
 skyking.com.tw
 sndcdn.com
+soundcloud.cloud
 soundcloud.com
 spoti.fi
 spotify.com

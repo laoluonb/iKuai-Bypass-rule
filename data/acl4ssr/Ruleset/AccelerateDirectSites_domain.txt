@@ -44,6 +44,7 @@ cibntv.net
 clouddn.com
 cloudxns.net
 cmbchina.com
+cn.download.nvidia.com
 cn163.net
 cnblogs.com
 cnki.net
@@ -73,6 +74,7 @@ fantasy.tv
 feng.com
 fengkongcloud.com
 fir.im
+focuschina.com
 frdic.com
 fresh-ideas.cc
 ganji.com
@@ -127,11 +129,13 @@ lizhifm.com
 luoo.net
 lvmama.com
 lxdns.com
+made-in-china.com
 maoyan.com
 meilishuo.com
 meituan.com
 meituan.net
 meizu.com
+micstatic.com
 migucloud.com
 miguvideo.com
 mobike.com
@@ -194,6 +198,7 @@ tianyaui.com
 tietuku.com
 tiexue.net
 tmiaoo.com
+trademessenger.com
 trip.com
 ttmeiju.com
 tudou.com
@@ -202,6 +207,7 @@ tuniucdn.com
 umengcloud.com
 upyun.com
 uxengine.net
+vemic.com
 videocc.net
 vivo.com
 wandoujia.com

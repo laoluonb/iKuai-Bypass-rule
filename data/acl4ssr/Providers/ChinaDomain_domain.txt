@@ -138,6 +138,7 @@ cloudxns.net
 cm.steampowered.com
 cmbchina.com
 cmpassport.com
+cn.download.nvidia.com
 cn163.net
 cnblogs.com
 cnki.net
@@ -200,11 +201,13 @@ feiliao.com
 feng.com
 fengkongcloud.com
 fir.im
+focuschina.com
 foxmail.com
 frdic.com
 fresh-ideas.cc
 ganji.com
 ganjistatic1.com
+gcloudsvcs.com
 geetest.com
 geilicdn.com
 ghpym.com
@@ -212,6 +215,7 @@ gifshow.com
 go2map.com
 godic.net
 got001.com
+gstore.val.manlaxy.com
 gtimg.com
 guazi.com
 gwdang.com
@@ -324,6 +328,7 @@ log1.cmpassport.com
 luoo.net
 lvmama.com
 lxdns.com
+made-in-china.com
 maoyan.com
 mdn.open.wo.cn
 meilishuo.com
@@ -338,6 +343,7 @@ mgtv.com
 mi-img.com
 mi.com
 miaopai.com
+micstatic.com
 migucloud.com
 miguvideo.com
 miui.com
@@ -501,6 +507,7 @@ toutiaohao.com
 toutiaohao.net
 toutiaoimg.com
 toutiaopage.com
+trademessenger.com
 trip.com
 ttmeiju.com
 tudou.com
@@ -514,6 +521,7 @@ upaiyun.com
 upyun.com
 uxengine.net
 v-56.com
+vemic.com
 videocc.net
 vip.com
 vipstatic.com
