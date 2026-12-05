@@ -659,7 +659,7 @@
       "source": "Providers/ProxyGFWlist.yaml",
       "domain_output": "data/acl4ssr/Providers/ProxyGFWlist_domain.txt",
       "isp_output": null,
-      "domains": 4407,
+      "domains": 4410,
       "ips": 0,
       "skipped": 12
     },
@@ -2667,7 +2667,7 @@
       "source": "Ruleset/ProxyGFWlist.list",
       "domain_output": "data/acl4ssr/Ruleset/ProxyGFWlist_domain.txt",
       "isp_output": null,
-      "domains": 4407,
+      "domains": 4410,
       "ips": 0,
       "skipped": 13
     },
@@ -3048,6 +3048,6 @@
       "skipped": 0
     }
   ],
-  "merged_domains": 100570,
+  "merged_domains": 100573,
   "merged_ips": 10561
 }
