@@ -54753,6 +54753,9 @@ bybit.ada.support
 bybit.biz
 bybit.cloud
 bybit.com
+bybit.eu
+bybit.kz
+bybit.org
 bybitglobal.com
 bybmahbyaidix.com
 bybmfntv.xyz
@@ -363315,6 +363318,7 @@ wsod.com
 wsogqp.klikdokter.com
 wsokomw.com
 wsoso.com
+wsot2022.com
 wsoue.com
 wsoversea.com
 wsoversea.org
