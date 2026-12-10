@@ -222392,13 +222392,10 @@ ntopqualitylink.com
 ntoucbwriboqc.site
 ntouovaqguscr.website
 ntozchv.icu
-ntp-b.nist.gov
 ntp-c.colorado.edu
-ntp-d.nist.gov
 ntp-os01.ocn.ad.jp
 ntp-tk01.ocn.ad.jp
 ntp-tk02.ocn.ad.jp
-ntp-wwv.nist.gov
 ntp.dnsbalance.ring.gr.jp
 ntp.fiord.ru
 ntp.jst.mfeed.ad.jp
@@ -312343,6 +312340,7 @@ stdirection.com
 stdlpoiylkijs.online
 stdm.ayudante.jp
 stdoms.ac.uk
+stdtime.gov.hk
 stdvklgwhcnht.website
 stdwound.cfd
 ste.siemens-healthineers.cloud
@@ -326772,6 +326770,7 @@ time.aktion-mensch.de
 time.apple.com
 time.asia.apple.com
 time.aws.com
+time.chu.nrc.ca
 time.cloudflare.com
 time.com
 time.euro.apple.com
@@ -326781,6 +326780,8 @@ time.gov
 time.metimespain.com
 time.nist.gov
 time.nrc.ca
+time.smg.gov.mo
+time.ufe.cz
 time.windows.com
 time.xtracloud.net
 time1.apple.com
