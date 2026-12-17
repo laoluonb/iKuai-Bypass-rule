@@ -5,7 +5,7 @@
     "data/v2ray-rules-dat/.sync-manifest-direct-list.json",
     "data/v2ray-rules-dat/direct-list_domain.txt"
   ],
-  "domains": 108558,
+  "domains": 108272,
   "ips": 0,
-  "skipped": 56
+  "skipped": 52
 }
