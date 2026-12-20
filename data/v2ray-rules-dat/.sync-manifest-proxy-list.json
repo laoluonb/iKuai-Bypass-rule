@@ -5,7 +5,7 @@
     "data/v2ray-rules-dat/.sync-manifest-proxy-list.json",
     "data/v2ray-rules-dat/proxy-list_domain.txt"
   ],
-  "domains": 26785,
+  "domains": 26828,
   "ips": 0,
   "skipped": 224
 }
