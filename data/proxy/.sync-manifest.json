@@ -16,9 +16,9 @@
   "blocked_isp_urls": [
     "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/text/cn.txt"
   ],
-  "raw_domains": 515141,
+  "raw_domains": 515142,
   "raw_ips": 26344,
-  "domains": 385021,
+  "domains": 385022,
   "ips": 11502,
   "blocked_domains": 130120
 }
