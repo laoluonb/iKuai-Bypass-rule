@@ -18212,7 +18212,6 @@ ad.outsidehub.com
 ad.outstream.today
 ad.owlair.net
 ad.oyy.ru
-ad.ozone.ru
 ad.palazzoadm.com.br
 ad.pandora.tv
 ad.parkvv.com
@@ -18444,7 +18443,6 @@ ad3634a6aa.d5062842da.com
 ad373.com
 ad399fae94.com
 ad4.bigmir.net
-ad4.mail.ru
 ad4.speedbit.com
 ad4.udn.com
 ad41.atlas.cz
@@ -18726,8 +18724,6 @@ adblocksosal.ru
 adblockstream.com
 adblockstrtape.link
 adblockstrtech.link
-adblogger.vk.com
-adblogger.vk.ru
 adblox.net
 adbma.com
 adbmetrics.abc.es
@@ -19901,7 +19897,6 @@ admessage.support
 admeta.com
 admeta.vo.llnwd.net
 admetric.io
-admetrica.ru
 admetrics.events
 admetricspro.com
 admex.com
@@ -20699,12 +20694,10 @@ ads-elsevier.net
 ads-for-free.com
 ads-game-187f4.firebaseapp.com
 ads-game-configuration-master.ads.prd.ie.internal.unity3d.com
-ads-gate.wildberries.ru
 ads-im-netz.de
 ads-image.production-public.tubi.io
 ads-img.mozilla.org
 ads-impressions.com
-ads-integration.rustore.ru
 ads-interfaces.sc-cdn.net
 ads-jp.tiktok.com
 ads-leaseweb.appsgeyser.com
@@ -20716,7 +20709,6 @@ ads-lot.ru
 ads-m.rustore.ru
 ads-management.su
 ads-media.gameforge.com
-ads-media.wildberries.ru
 ads-monitor.xyz
 ads-partners.coupang.com
 ads-pixiv.net
@@ -20964,7 +20956,6 @@ ads.cybersales.cz
 ads.d21.media
 ads.dabi.ir
 ads.dada.it
-ads.dahlmessenger.com
 ads.dailycamera.com
 ads.dandelionchocolate.jp
 ads.datateam.co.uk
@@ -21426,7 +21417,6 @@ ads.rootzoo.com
 ads.rottne.com
 ads.rubiconproject.com
 ads.ruralpress.com
-ads.rustore.ru
 ads.sacbee.com
 ads.safarme.ir
 ads.salemall.vn
@@ -21595,8 +21585,6 @@ ads.virtual-nights.com
 ads.virtualcountries.com
 ads.virtuopolitan.com
 ads.vishare.vn
-ads.vk.com
-ads.vk.ru
 ads.vlr.vn
 ads.vnumedia.com
 ads.vovlive.vn
@@ -21625,7 +21613,6 @@ ads.wetpussy.sexy
 ads.whoishostingthis.com
 ads.wiezoekje.nl
 ads.wikia.nocookie.net
-ads.wildberries.ru
 ads.win555capi.com
 ads.wineenthusiast.com
 ads.winsite.com
@@ -21648,8 +21635,6 @@ ads.xxxad.net
 ads.yahoo.com
 ads.yahoo.de
 ads.yam.com
-ads.yandex.com
-ads.yango.com
 ads.yeeyi.com
 ads.yenimedya.com.tr
 ads.yimg.com
@@ -21784,7 +21769,6 @@ ads8.fpt.vn
 ads80.com
 adsaccount.appcpi.net
 adsadmin.corusradionetwork.com
-adsadvisor.io
 adsafeprotected.com
 adsafety.net
 adsaga.telgenytt.se
@@ -21796,9 +21780,6 @@ adsalo.com
 adsalvo.com
 adsandcomputer.com
 adsapi.snapchat.com
-adsapp.dahlmessenger.com
-adsapp.stage.telega.info
-adsapp.telega.info
 adsarcade.com
 adsassets-ipv6.waze.com
 adsassets.waze.com
@@ -22026,7 +22007,6 @@ adsgid.com
 adsgig.com
 adsgno.tuinexpress.nl
 adsgo.nhipcaudautu.vn
-adsgram.ai
 adsgravity.io
 adshack.com
 adshare.freedocast.com
@@ -22695,12 +22675,10 @@ adv.mpvc.it
 adv.mxmcdn.net
 adv.nexthardware.com
 adv.ocrwebmedia.com
-adv.ozon.ru
 adv.pilseta24.lv
 adv.r7.com
 adv.red
 adv.riza.it
-adv.rustore.ru
 adv.s8bbs.com
 adv.skinbodysaude.com
 adv.strategy.it
@@ -22709,7 +22687,6 @@ adv.topvideo.tj
 adv.ukrinform.com
 adv.unionesarda.it
 adv.virgilio.it
-adv.vk.ru
 adv.vnnshop.vn
 adv.vz.ru
 adv.webmd.com
@@ -22840,13 +22817,7 @@ adversolutions.com
 adverster.com
 adversting.riamedia.com.ua
 advert-admin.vnay.vn
-advert-api-sandbox.wb.ru
-advert-api-sandbox.wildberries.ru
-advert-api.wb.ru
-advert-api.wildberries.ru
 advert-layer.de
-advert-media-api.wb.ru
-advert-media-api.wildberries.ru
 advert.livesportmedia.eu
 advert.polonsil.ru
 advert.punyu.com
@@ -22955,7 +22926,6 @@ advisory.rottne.com
 advisorycloud-dev.actonservice.com
 advit.it
 adviva.net
-advk.vk.ru
 advkino.ru
 advlistings.com
 advmaiotg.com
@@ -24602,7 +24572,6 @@ agelzcxqccfxo.space
 agemys.org
 agenciaplanner.arenaeletromusic.com.br
 agenciaplanner.casadostransformadores.com.br
-agency-adv.ozon.ru
 agency.elevationservicesllc.com
 agency.ultraweb-ai.com
 agency2.ru
@@ -27122,7 +27091,6 @@ alibabacloud.com.hk
 alibabacloud.com.my
 alibabacloud.com.sg
 alibabacloud.com.tw
-alibabacloudsso.com
 alibabadesign-enable.com
 alibabainno.com
 alibabapictures.com
@@ -29182,7 +29150,6 @@ analytics-1.cavai.com
 analytics-2.aasaam.com
 analytics-3.aasaam.com
 analytics-active.net
-analytics-adv.ozon.ru
 analytics-api-s.cloudinary.com
 analytics-api.a-f.io
 analytics-api.byub.org
@@ -29263,7 +29230,6 @@ analytics-sprint.qoqa.com
 analytics-ssl.allconnect.com
 analytics-ssl.bradyid.com
 analytics-ssl.seton.co.uk
-analytics-stage.wildberries.ru
 analytics-stamp.confi.com.vc
 analytics-static.ugc.bazaarvoice.com
 analytics-stg.samsungknox.com
@@ -29650,7 +29616,6 @@ analytics.global.sky.com
 analytics.gnetworks.xyz
 analytics.go.com
 analytics.gokwik.co
-analytics.google.com
 analytics.gooogol.com
 analytics.gorillanation.com
 analytics.gotama.link
@@ -30355,7 +30320,6 @@ analytics.viture.dev
 analytics.vivint.com
 analytics.vixcloud.co
 analytics.vk.asahi.co.jp
-analytics.vk.ru
 analytics.vnncdn.net
 analytics.vnpt.vn
 analytics.vnreview.vn
@@ -30414,7 +30378,6 @@ analytics.wienerberger.si
 analytics.wienerberger.sk
 analytics.wienerberger.ua
 analytics.wikitide.net
-analytics.wildberries.ru
 analytics.wildlifestudios.com
 analytics.wildtangent.com
 analytics.winetip.com
@@ -31972,8 +31935,6 @@ api-ao.adison.co
 api-building.fun
 api-deal.kechenggezi.com
 api-engage-us.sitecorecloud.io
-api-eu.carrotquest.app
-api-eu.carrotquest.io
 api-ext.bixbitemarketing.com
 api-external.adsvani.com
 api-extractor.com
@@ -31986,7 +31947,6 @@ api-greenkub.greenkub.fr
 api-h.outgrow.co
 api-hotmart-tracking-manager.hotmart.com
 api-iam.intercom.io
-api-js.mindbox.ru
 api-js.mixpanel.com
 api-keks.com
 api-ktm.kkday.com
@@ -32005,18 +31965,12 @@ api-pravoved.s3.amazonaws.com
 api-priconne-redive.cygames.jp
 api-proxy.bee7.com
 api-push.com
-api-ru.carrotquest.app
-api-ru.carrotquest.io
-api-ru.mindbox.cloud
 api-scsdk.appcloudbox.net
 api-sdk-tracking.beaconbank.jp
 api-sdk.beaconbank.jp
-api-secure.carrotquest.app
-api-secure.carrottrack.app
 api-secure.recaptcha.net
 api-secure.solvemedia.com
 api-shrek.net.jumia.com.gh
-api-staging.mindbox.ru
 api-stape.bennimoda.com.br
 api-stape.biancastore.com.br
 api-stape.helpfacil.com.br
@@ -32289,9 +32243,6 @@ api.cariani.com.br
 api.carlaandrea.com.br
 api.carolinamueller.com.br
 api.carolmariath.com.br
-api.carrotquest.app
-api.carrotquest.io
-api.carrottrack.app
 api.cartaoconfarma.com.br
 api.casadapaneladeferro.com.br
 api.casadasmadeiraspraiagrande.com.br
@@ -32387,8 +32338,6 @@ api.damarissaraivaacademy.com.br
 api.dancedogwhisper.com
 api.danielsoutoortopedista.com.br
 api.darienseguros.com.br
-api.dashly.app
-api.dashlytrack.app
 api.dasports.com.br
 api.data-analytics.pokemon.com
 api.datadoghq.com
@@ -32874,8 +32823,6 @@ api.michellemanfroi.com.br
 api.microsoftapp.net
 api.milleniumtec.com.br
 api.mimarbaby.com
-api.mindbox.cloud
-api.mindbox.ru
 api.miner.beeppool.org
 api.minhabibliaeuvouler.com.br
 api.minhaclinicalucrativa.com.br
@@ -33616,7 +33563,6 @@ apozemzebrule.com
 app-ab37.marketo.com
 app-adforce.jp
 app-ads-services.com
-app-analytics-services-att.com
 app-analytics-services.com
 app-analytics.snapchat.com
 app-branch.yummybazaar-qa.com
@@ -41393,7 +41339,6 @@ b1o8h004u5.com
 b1tow9h4erpw.anur.polymerdev.com
 b1xuekes.xyz
 b1zftjhtwb.com
-b2.mail.ru
 b20p6lt350nt.app.polymersearch.com
 b21379380e.com
 b21be0a0c8.com
@@ -45188,7 +45133,6 @@ beginfrightsuit.com
 beginnerfurglow.com
 beginnerhooligansnob.com
 beginnerpancake.com
-beginners-adv.ozon.ru
 beginninggoondirections.com
 beginningirresponsibility.com
 beginningstock.com
@@ -53457,7 +53401,6 @@ bs.adledge.com
 bs.bienestar100.com
 bs.commontools.net
 bs.eyeblaster.akadns.net
-bs.mail.ru
 bs.nakanohito.jp
 bs.orsk.ru
 bs.serving-sys.ru
@@ -65235,8 +65178,6 @@ clck.edadeal.ru
 clck.fivetuesdays.com
 clck.ru
 clck.yandex.com
-clck.yandex.net
-clck.yango.com
 clckcloud.com
 clckdm.domclick.ru
 clckmedia.club
@@ -65703,7 +65644,6 @@ click.redtrk.hotusnews.com
 click.rollouki.com
 click.rssfwd.com
 click.ru
-click.rustore.ru
 click.rypr.ru
 click.sakuralive.com
 click.scour.com
@@ -71444,7 +71384,6 @@ copieranewcaller.com
 copiercarriage.com
 copilot-proxy.githubusercontent.com
 copilot-stg.com
-copilot-telemetry-service.githubusercontent.com
 copilot-telemetry.githubusercontent.com
 copilot.cloud.microsoft
 copilot.com
@@ -76161,7 +76100,6 @@ cxhhvmkwfh.com
 cxhjeu8kbm3r75.rest
 cxhqpbwmyfskzt.com
 cxhtodgorrq.com
-cxhub.ru
 cxidvoykswqjmt.net
 cxiebfdqydf.com
 cxiegxvvbtmxo.space
@@ -86798,7 +86736,6 @@ dc.ads.linkedin.com
 dc.allianz-vertrieb.de
 dc.allianzgegenschmerz.de
 dc.allianzpp.com
-dc.applicationinsights.azure.com
 dc.areacliente.repsolluzygas.com
 dc.audi.com
 dc.banggood.com
@@ -130740,7 +130677,6 @@ google-access.net
 google-ads.hara.vn
 google-analyticals.com
 google-analytics-cn.com
-google-analytics-suite.ozon.ru
 google-analytics.bi.owox.com
 google-analytics.com
 google-js-01.xyz
@@ -130993,7 +130929,6 @@ googleacquisitionmigration.com
 googleadapis.com
 googleadapis.l.google.com
 googleads-cn.com
-googleads.com
 googleads.github.io
 googleadservices-cn.com
 googleadservices.com
@@ -148937,7 +148872,6 @@ httjs.davidscookies.com
 http-icloud.com
 http-inputs-notion.splunkcloud.com
 http-intake.logs.datadoghq.com
-http-intake.logs.us5.datadoghq.com
 http.52dsj.com
 httpaccess.com
 httpads.com
@@ -180750,7 +180684,6 @@ live.alsace20.fr
 live.amplifo.com
 live.apollon.tv
 live.apostoltv.hu
-live.applicationinsights.azure.com
 live.arkumedia.com
 live.atameken.cdnvideo.ru
 live.azstartv.com
@@ -191431,7 +191364,6 @@ loyalambach.click
 loyalgreen.pro
 loyalis.co
 loyallylunacy.com
-loyalnost-adv.ozon.ru
 loyalpalpatelair.com
 loyalracingelder.com
 loycsuoivghoy.space
@@ -196222,7 +196154,6 @@ marketing-fl.waterstonemortgage.com
 marketing-form.fiat.com
 marketing-guerilla.de
 marketing-info.cargurus.com
-marketing-info.wildberries.ru
 marketing-nirvana.com
 marketing-page.de
 marketing-profis.net
@@ -198342,7 +198273,6 @@ marketo.tv
 marketodesigner.com
 marketolive.com
 marketperf.com
-marketplace-sentry.wb.ru
 marketplacepro.ru
 marketreports.autovistagroup.com
 marketresearch.jacksonhealthcare.com
@@ -199833,7 +199763,6 @@ mc.webvisor.com
 mc.webvisor.org
 mc.yandex.com
 mc.yandex.md
-mc.yandex.net
 mc.yandex.ru
 mc.yango.com
 mc0pagg4ao.com
@@ -213998,7 +213927,6 @@ myadsserver.com
 myadstack.net
 myadstats.com
 myadultimpressions.com
-myadx.net
 myaffiliateprogram.com
 myaffiliates.com
 myaffpartners.com
@@ -217735,7 +217663,6 @@ new-3lunch.net
 new-access802.net
 new-address.tk
 new-adtest.pages.dev
-new-adv.ozon.ru
 new-akiba.com
 new-campus-basildon.ac.uk
 new-coll-cf.ac.uk
@@ -224240,7 +224167,6 @@ o091i.com
 o0dn.icu
 o0o.bezbs8xygl.xyz
 o0rnzwzst5.com
-o1158394.ingest.us.sentry.io
 o11y-proxy-otel-frontend.meli.com
 o12zs3u2n.com
 o17kbwlq9p.com
@@ -224254,8 +224180,6 @@ o1o6tadz5p.com
 o1qry0qq83.com
 o1ych4jb.com
 o2.ikontwerpflyers.nl
-o207216.ingest.sentry.io
-o207216.ingest.us.sentry.io
 o22kkhvftcvyvehicjlup5o9.2qt33tff8318yzj.cyou
 o24o.ru
 o25241l84jmcukt.cfd
@@ -224273,7 +224197,6 @@ o3.puroomega.com
 o3.ru
 o313o.com
 o33249.ingest.sentry.io
-o33249.ingest.us.sentry.io
 o333o.com
 o35e79f2.eulerian.io
 o35jufwu6.com
@@ -224297,7 +224220,6 @@ o3vegl8mhh47wpzfuqv2gxq9ci2.cfd
 o3xle.5u6lwmylofptpqofwgbu8p8kt1tp4w7ewl.cyou
 o4.2kvhrgxfor4bir5hbi2wt6qrhf2jp9e6pfcnm.cyou
 o40d17vln.com
-o4504926511693824.ingest.sentry.io
 o45u8m8gh.i554zgpgl3wpwmy452ymxltyo4xb3o.cyou
 o4gph42vjg17vgzx54gq2xuw.cfd
 o4nofsh6.de
@@ -229343,7 +229265,6 @@ openadx.com
 openai-api.arkoselabs.com
 openai.com
 openai.org
-openai.qualtrics.com
 openaiapi-site.azureedge.net
 openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 openaicom.imgix.net
@@ -233099,7 +233020,6 @@ p123p.com
 p12acx.com
 p15vjj3og.com
 p16-ad.byteoversea.com
-p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
 p16-tiktokcdn-com.akamaized.net
 p16-tiktokcdn-com.akamaized.net.iberostar.com
 p192.eastbaytimes.com
@@ -239919,7 +239839,6 @@ pixel.renanpivetta.com.br
 pixel.roymorgan.com
 pixel.rubiconproject.com
 pixel.rubiconproject.net.akadns.net
-pixel.rustore.ru
 pixel.s3xified.com
 pixel.safe-installation.com
 pixel.scoring.ru
@@ -239958,7 +239877,6 @@ pixel.wp.com
 pixel.wp.pl
 pixel.xmladfeed.com
 pixel.yabidos.com
-pixel.yandex.com
 pixel.yola.com
 pixel.zuhrtech.com
 pixel.zumby.io
@@ -245611,7 +245529,6 @@ produkte.ricoh.at
 produkte.ricoh.de
 produktionsdruck.ricoh.de
 produto.jorgepenillo.com.br
-prodvizhenie-adv.ozon.ru
 prodwaves.pro
 proeroclips.pro
 proetusbramble.com
@@ -252774,7 +252691,6 @@ questioningtosscontradiction.com
 questionmarket.com
 questionneuroticgrief.com
 questionpro.com
-questions-adv.ozon.ru
 questions.theanswerco.com
 questionschildish.com
 questionsconnected.com
@@ -253938,7 +253854,6 @@ r0wa9z6t8t.ru
 r1.arts-mail.com
 r1.ati.su
 r1.ddlnk.net
-r1.mail.ru
 r1.ritikajoshi.com
 r1.romeflirt.com
 r1.rucken.pl
@@ -257460,7 +257375,6 @@ reklam.yonlendir.com
 reklam1.akhisar.bel.tr
 reklam7.com
 reklam8.net
-reklama.mail.ru
 reklama.mironet.cz
 reklama.onet.pl
 reklama.shinden.eu
@@ -272539,15 +272453,12 @@ sentinelpro.com
 sentrapromosi.com
 sentrol.cl
 sentry-cdn.com
-sentry-ng.g.smailru.net
 sentry.alaatv.com
 sentry.alibaba.ir
 sentry.bale.sh
 sentry.basalam.com
 sentry.cafebazaar.org
 sentry.dev
-sentry.dev-my.com
-sentry.dev-my.games
 sentry.divar.cloud
 sentry.fidibo.net
 sentry.filmnet.ir
@@ -272555,28 +272466,20 @@ sentry.footballiapp.com
 sentry.hamravesh.com
 sentry.hetzner.company
 sentry.io
-sentry.iptv.rt.ru
 sentry.justwatch.com
 sentry.malltina.com
 sentry.mci.dev
 sentry.mediacdn.vn
 sentry.mielse.com
-sentry.mindbox.ru
 sentry.namava.ir
 sentry.outbid.io
-sentry.ozon.ru
 sentry.pnblab.com
-sentry.popmechanic.ru
-sentry.ppy.sh
 sentry.prod.mozaws.net
 sentry.querastaff.ir
 sentry.rottne.com
 sentry.rstprgapipt.com
-sentry.rustore.ru
 sentry.siepomaga.pl
-sentry.viqeo.tv
 sentry.virgool.io
-sentry.wb.ru
 sentry.yektanet.tech
 sentry01.zerg.rambler.ru
 sentrymagic.com
@@ -294454,7 +294357,6 @@ src.vector.com
 src.zf313.com
 srcap.4patriots.com
 srcf.ucam.org
-srch-telemeter10.g.smailru.net
 srch.life
 srcip.com
 srcips.com
@@ -305746,7 +305648,6 @@ stackpath.com
 stackpath.dev
 stackprotectnational.com
 stackrealreliant.com
-stacks.vk-portal.net
 stacksnippets.net
 stackup-ai.com
 stacyvandenbergboobs.com
@@ -310918,7 +310819,6 @@ stats.cymbiant.co.uk
 stats.cynicalsignals.com
 stats.cz
 stats.dagensmedia.se
-stats.dahlmessenger.com
 stats.dailyposter.com
 stats.dalinwilliams.com
 stats.danestevens.dev
@@ -310954,7 +310854,6 @@ stats.deluxe.com
 stats.denatlahi.se
 stats.depends-on-the-definition.com
 stats.deutschlandsim.de
-stats.dev.telega.info
 stats.dev.zaloapp.com
 stats.develop.wwdcscholars.com
 stats.developingperspective.com
@@ -312044,7 +311943,6 @@ stats.tehila.gov.il
 stats.tekin.co.uk
 stats.telecom.co.nz
 stats.teledyski.info
-stats.telega.info
 stats.telegraph.co.uk
 stats.telenor.se
 stats.temptcdn.com
@@ -319289,7 +319187,6 @@ t.lw1kkn78knnq9j.cyou
 t.madeforthis.duke.edu
 t.magano.sk
 t.maggies-tanks.com
-t.mail.ru
 t.makefatcry.com
 t.makethingshappy.io
 t.malvera.ro
@@ -321900,7 +321797,6 @@ target.virginmoney.com.au
 target.visitandorra.com
 target.visitsingapore.com
 target.vivid.com
-target.vk.com
 target.vodafone.es
 target.volkswagenfinancialservices.nl
 target.vr-bankenportal.de
@@ -326945,12 +326841,9 @@ tiktokglobalshopv.com
 tiktokminis.us
 tiktokmusic.app
 tiktokpangle.us
-tiktokshop.com
-tiktokstaticb.com
 tiktokv.com
 tiktokv.eu
 tiktokv.us
-tiktokvapp.com
 tiktokw.eu
 tiktokw.us
 tiku.io
@@ -349049,6 +348942,7 @@ v2cigs.com
 v2e5kim4o.com
 v2ex.co
 v2ex.com
+v2ex.pro
 v2fly.org
 v2kb8uikm1e598b4trjvlir.cfd
 v2mlemerald.com
@@ -358953,7 +358847,6 @@ web-analytic.ghtk.vn
 web-analytics.ica.se
 web-analytics.lastpass.com
 web-analytics.mona.host
-web-analytics.wildberries.ru
 web-bars.com
 web-beacon.starii-rover.com
 web-bird.jp
@@ -360040,7 +359933,6 @@ webuysupplystore.mooo.com
 webvdelpqtncq.website
 webvideomarketing.ru
 webvisor.com
-webvisor.org
 webvisor.ru
 webvitals.luxnet.ua
 webwap.org
@@ -361432,7 +361324,6 @@ whiteforwardlines.com
 whitegates-feu.ac.uk
 whitehalfabrr.club
 whiteinflammablejaws.com
-whiteline.mail.ru
 whitenoisenews.com
 whitensfest.com
 whitenshektare.qpon
@@ -369760,13 +369651,6 @@ xapcxjkj.com
 xapdygobaljmh.online
 xaphxtqdlqk.com
 xapi.juicyads.com
-xapi.ozon.by
-xapi.ozon.com
-xapi.ozon.com.by
-xapi.ozon.com.kz
-xapi.ozon.kz
-xapi.ozon.ru
-xapi.ozonru.me
 xapkgame.com
 xapp510394368c1000199.f.l.z.lb.core-cdn.net
 xapplist.com
@@ -375901,7 +375785,6 @@ yanchtukpxojq.space
 yanchw.fiyo.de
 yande.re
 yandex-bank.net
-yandex-metrica.ru
 yandex-team.com
 yandex-team.ru
 yandex.31vaktiamp.pp.ua
@@ -375970,7 +375853,6 @@ yanglaopt.net
 yangliq.com
 yangliu.ink
 yangniupiju.com
-yango-ads.com
 yango-b2b.com
 yango-team.com
 yango-tech.com
@@ -378378,7 +378260,6 @@ youboranqs02.com
 youboy.com
 youcandrawanything.com
 youcanoptout.com
-youdaoads.com
 youdatingrealm.com
 youdatlng.com
 youdenparuras.com
@@ -378690,11 +378571,16 @@ youtube.co.hu
 youtube.co.id
 youtube.co.il
 youtube.co.in
+youtube.co.it
 youtube.co.jp
 youtube.co.ke
 youtube.co.kr
 youtube.co.ma
+youtube.co.me
+youtube.co.ni
+youtube.co.nl
 youtube.co.nz
+youtube.co.rs
 youtube.co.th
 youtube.co.tz
 youtube.co.ug
@@ -378712,6 +378598,7 @@ youtube.com.bo
 youtube.com.br
 youtube.com.by
 youtube.com.co
+youtube.com.cy
 youtube.com.do
 youtube.com.ec
 youtube.com.ee
@@ -378725,6 +378612,7 @@ youtube.com.hn
 youtube.com.hr
 youtube.com.jm
 youtube.com.jo
+youtube.com.kh
 youtube.com.kw
 youtube.com.lb
 youtube.com.lv
@@ -378757,6 +378645,7 @@ youtube.cr
 youtube.cz
 youtube.de
 youtube.dk
+youtube.ec
 youtube.ee
 youtube.es
 youtube.fi
@@ -378766,8 +378655,10 @@ youtube.googleapis.com
 youtube.gr
 youtube.gt
 youtube.hk
+youtube.hn
 youtube.hr
 youtube.hu
+youtube.id
 youtube.ie
 youtube.in
 youtube.iq
@@ -378778,6 +378669,7 @@ youtube.jp
 youtube.kr
 youtube.kz
 youtube.la
+youtube.li
 youtube.lk
 youtube.local
 youtube.lt
@@ -378821,6 +378713,7 @@ youtube.ug
 youtube.uy
 youtube.vn
 youtube2top.com
+youtubebrandcast.com
 youtubecenter.net
 youtubecisco.com
 youtubecn.com
@@ -378837,8 +378730,10 @@ youtubego.in
 youtubei.googleapis.com
 youtubekids.com
 youtubemobilesupport.com
+youtubemusic.com
 youtuber-cash.buzz
 youtubesave.org
+youtubetv.com
 youtuhe.com
 youtui.net
 youtui456.com

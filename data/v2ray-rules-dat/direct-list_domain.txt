@@ -8708,7 +8708,6 @@ accio.com
 acclb.com
 acconsys.com
 accopower.com
-account-cn.alibabacloud.com
 account.htcvive.com
 accr.cc
 accsh.org
@@ -8965,10 +8964,6 @@ adqiyu.com
 adqtt.net
 adquan.com
 adrkwai.com
-ads3-normal-hl.zijieapi.com
-ads3-normal.zijieapi.com
-ads5-normal-hl.zijieapi.com
-ads5-normal.zijieapi.com
 ads66.com
 ads8.com
 adsalecdn.com
@@ -11223,7 +11218,6 @@ api-expo.com
 api-forwards.com
 api-m.com
 api-vod-qcloud.com
-api.alibabacloud.com
 api.anythinktech.com
 api.blipsandchitz.me
 api.so
@@ -11238,7 +11232,6 @@ apifox.com
 apifoxmock.com
 apigateway.info
 apigwtencent.com
-apilog-web.acfun.cn
 apim.work
 apimkt.net
 apipost.net
@@ -18536,10 +18529,8 @@ ceydz.com
 ceyice.net
 ceyige.com
 cezhu.net
-cf-china.info
 cf-ns.com
 cf-ns.net
-cf-ns.site
 cf-ns.tech
 cf115.com
 cf69.com
@@ -18608,8 +18599,6 @@ cfsuper.com
 cftcredit.com
 cftea.com
 cftecgroup.com
-cftest7.com
-cftest8.com
 cftsupport.com
 cftzqinzhou.com
 cfucn.com
@@ -21583,14 +21572,10 @@ clouddream.net
 cloudencent.com
 cloudflare-cn.com
 cloudflare.fun
-cloudflareanycast.net
 cloudflarecn.net
-cloudflareglobal.net
 cloudflareinsights-cn.com
 cloudflareip.com
-cloudflareperf.com
 cloudflareprod.com
-cloudflarestaging.com
 cloudflarestoragegw.com
 cloudflvare.com
 cloudfoshan.com
@@ -21969,11 +21954,9 @@ cn-wisely.com
 cn-witmed.com
 cn-xinye.com
 cn-zhentai.com
-cn.alibabacloud.com
 cn.bing.com
 cn.bing.net
 cn.net
-cn.pool.ntp.org
 cn.sc.com
 cn0-6.com
 cn006.com
@@ -24636,7 +24619,6 @@ ctdcdn.com
 ctdcn.com
 ctdisk.com
 ctdns.net
-ctdsb.clouddiffuse.xyz
 ctdsb.com
 ctdsb.net
 ctdzsk.com
@@ -49858,7 +49840,6 @@ iyys.ltd
 iyz168.com
 izacholsm.com
 izaodao.com
-izattime.qcomgeo2.com
 izazamall.com
 izb.pub
 izdatatech.com
@@ -59426,11 +59407,6 @@ loftcn.com
 lofter.com
 lofu.net
 log-research.com
-log-sdk.gifshow.com
-log3-applog-hl.fqnovel.com
-log3-applog.fqnovel.com
-log5-applog-hl.fqnovel.com
-log5-applog.fqnovel.com
 logacg.com
 logclub.com
 logi.im
@@ -59719,6 +59695,7 @@ loushi.com
 lousj.com
 lousw.com
 louyue.com
+lovart.ai
 lovcuty.com
 love-freedom.com
 love-math-edu.com
@@ -67278,22 +67255,8 @@ ntlcjd.com
 ntlnrtx.com
 ntmlxm.com
 ntmyexp.com
-ntp.aliyun.com
 ntp.felixc.at
-ntp.tencent.com
-ntp1.aliyun.com
-ntp1.tencent.com
 ntp123.com
-ntp2.aliyun.com
-ntp2.tencent.com
-ntp3.aliyun.com
-ntp3.tencent.com
-ntp4.aliyun.com
-ntp4.tencent.com
-ntp5.aliyun.com
-ntp5.tencent.com
-ntp6.aliyun.com
-ntp7.aliyun.com
 ntpcb.com
 ntpcn.com
 ntpharma.com
@@ -68674,16 +68637,13 @@ p2hp.com
 p2p001.com
 p2peye.com
 p2psearchers.com
-p3-ad-sign.byteimg.com
 p4pp.com
 p555.cc
 p5w.net
-p6-ad-sign.byteimg.com
 p6air.com
 p6sai.com
 p80.net
 p8games.com
-p9-ad-sign.byteimg.com
 p96q3p1m93.world
 pa.ci
 pa18.com
@@ -69421,8 +69381,6 @@ pgive.com
 pgjcqm.com
 pgjxo.com
 pgl-world.com
-pglstatp-sdk-toutiao.com
-pglstatp-snssdk-toutiao.com
 pglstatp-toutiao-b.com
 pglstatp-toutiao.com
 pgmcatalyst.com
@@ -74759,10 +74717,6 @@ rtfcpa.com
 rtfund.com
 rtfzfl.com
 rthpc.com
-rtlog3-applog-hl.fqnovel.com
-rtlog3-applog.fqnovel.com
-rtlog5-applog-hl.fqnovel.com
-rtlog5-applog.fqnovel.com
 rtmap.com
 rtmobi.cc
 rtprc.org
@@ -81493,7 +81447,6 @@ staticsoem.com
 staticswin.com
 stationpc.com
 statsinstall.xyz
-status.alibabacloud.com
 statuslarkoffice.com
 stay-bullish.com
 staybrowser.com
@@ -85791,7 +85744,6 @@ timbrd.com
 time-weekly.com
 time-year.com
 time.izatcloud.net
-time.xtracloud.net
 time163.com
 timecha.com
 timecloud.us
@@ -92842,7 +92794,6 @@ wlmqwb.com
 wlnh.net
 wlnjsb.com
 wlnmp.com
-wlog.kuaishou.com
 wlol.com
 wlphp.com
 wlplove.com
@@ -97577,7 +97528,6 @@ xtong-solar.com
 xtongs.com
 xtransfer.com
 xtrapowercn.com
-xtratime.qcomgeo2.com
 xtrc.net
 xtrunc.com
 xtsfuke.com
@@ -101230,7 +101180,6 @@ youchuhuodong.com
 youcloud.com
 youdajx.com
 youdao.com
-youdaoads.com
 youdaocaifu.com
 youdaochem.com
 youdas.com
