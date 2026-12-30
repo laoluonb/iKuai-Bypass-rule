@@ -19897,6 +19897,7 @@ admessage.support
 admeta.com
 admeta.vo.llnwd.net
 admetric.io
+admetrica.ru
 admetrics.events
 admetricspro.com
 admex.com
@@ -21425,6 +21426,7 @@ ads.samnytt.se
 ads.samsung.com
 ads.satyamonline.com
 ads.saymedia.com
+ads.sber.ru
 ads.scabee.com
 ads.scifi.com
 ads.scored.co
@@ -21579,6 +21581,7 @@ ads.viber.com
 ads.videosz.com
 ads.videy.co
 ads.vietbao.vn
+ads.viqeo.tv
 ads.viralize.tv
 ads.virginislandsdailynews.com
 ads.virtual-nights.com
@@ -21635,6 +21638,8 @@ ads.xxxad.net
 ads.yahoo.com
 ads.yahoo.de
 ads.yam.com
+ads.yandex
+ads.yandex.ru
 ads.yeeyi.com
 ads.yenimedya.com.tr
 ads.yimg.com
@@ -21769,6 +21774,7 @@ ads8.fpt.vn
 ads80.com
 adsaccount.appcpi.net
 adsadmin.corusradionetwork.com
+adsadvisor.io
 adsafeprotected.com
 adsafety.net
 adsaga.telgenytt.se
@@ -22007,6 +22013,7 @@ adsgid.com
 adsgig.com
 adsgno.tuinexpress.nl
 adsgo.nhipcaudautu.vn
+adsgram.ai
 adsgravity.io
 adshack.com
 adshare.freedocast.com
@@ -22687,10 +22694,13 @@ adv.topvideo.tj
 adv.ukrinform.com
 adv.unionesarda.it
 adv.virgilio.it
+adv.vk.com
 adv.vnnshop.vn
 adv.vz.ru
 adv.webmd.com
 adv.wp.pl
+adv.yandex.com
+adv.yandex.ru
 adv.yo.cz
 adv.zdnet.co.kr
 adv225489.ru
@@ -22848,7 +22858,9 @@ advertiseworld.com
 advertiseyourgame.com
 advertising-cdn.com
 advertising-cdn.dpgmedia.cloud
+advertising.adobe.com
 advertising.aol.com
+advertising.apple.com
 advertising.com
 advertising.goldseek.com
 advertising.lycos.com
@@ -27091,6 +27103,7 @@ alibabacloud.com.hk
 alibabacloud.com.my
 alibabacloud.com.sg
 alibabacloud.com.tw
+alibabacloudsso.com
 alibabadesign-enable.com
 alibabainno.com
 alibabapictures.com
@@ -27560,6 +27573,10 @@ allputuphesa.com
 allreach.actonservice.com
 allrightjerseydresser.com
 allrisks.actonservice.com
+allsaints.group
+allsaints.site
+allsaints.tv
+allsaintsm.com
 allseedmillard.qpon
 allshareware.com
 allsiemens.com
@@ -29150,6 +29167,7 @@ analytics-1.cavai.com
 analytics-2.aasaam.com
 analytics-3.aasaam.com
 analytics-active.net
+analytics-alv.google.com
 analytics-api-s.cloudinary.com
 analytics-api.a-f.io
 analytics-api.byub.org
@@ -30320,6 +30338,7 @@ analytics.viture.dev
 analytics.vivint.com
 analytics.vixcloud.co
 analytics.vk.asahi.co.jp
+analytics.vk.com
 analytics.vnncdn.net
 analytics.vnpt.vn
 analytics.vnreview.vn
@@ -30327,6 +30346,7 @@ analytics.vodgc.net
 analytics.volvocars.com
 analytics.vortexscans.com
 analytics.voxbusinesscard.com
+analytics.vpc.duolingo.com
 analytics.vpplayer.tech
 analytics.waifu2x.org
 analytics.warnertv.fr
@@ -33563,6 +33583,7 @@ apozemzebrule.com
 app-ab37.marketo.com
 app-adforce.jp
 app-ads-services.com
+app-analytics-services-att.com
 app-analytics-services.com
 app-analytics.snapchat.com
 app-branch.yummybazaar-qa.com
@@ -35192,6 +35213,7 @@ application.ricoh.ie
 application.taleo.com
 applicationassistantpal.com
 applicationgrabb.net
+applicationinsights.azure.com
 applicationinsights.io
 applicationinsights.net
 applicationmoleculepersonal.com
@@ -35300,6 +35322,8 @@ appmediagroup.com
 appmetr.com
 appmetrica.yandex.com
 appmetrica.yandex.net
+appmetrica.yandex.ru
+appmetrica.yango.com
 appmon.shinhan.com
 appn.center
 appnext-a.akamaihd.net
@@ -37311,6 +37335,9 @@ asnothycantyou.info
 aso1.net
 asoawhum.com
 asoewk.jaanuu.com
+asofme.com
+asofone.com
+asofone.xyz
 asogkhgmgh.com
 asohiejixgvry.site
 asokapygmoid.com
@@ -42108,6 +42135,7 @@ baiduvip.life
 baiduvjsbvjknlsvsv.com
 baiduwapjs1.chinaiiss.com
 baiduwudi929.xyz
+baiduyijian.com
 baiduyoukualiyun.com
 baiduyubaidu.com
 baiduzhidahao.cc
@@ -56732,6 +56760,7 @@ cafe.edersonbettoni.com.br
 cafe.empreendeday.com.br
 cafe.ethere.com.br
 cafe.foreverbrasilfbo.com.br
+cafe.github.com
 cafe.guiasexpertas.online
 cafe.pbfacas.com.br
 cafe.perception360.com.br
@@ -60086,6 +60115,7 @@ cddjdjwatndgja.com
 cddjj.kachava.com
 cddkmccgsxnps.online
 cddtsecure.com
+cddyjy.com
 cde497d52a.com
 cdea4d2cb10261.beer
 cdeaffjujxchf.com
@@ -62110,6 +62140,7 @@ cgqwgv.icu
 cgqyhwchxghqe.site
 cgrkk.godblessgrandparents.com
 cgrs.smu.edu.sg
+cgsan.com
 cgsaxsvjvswcu.space
 cgsisl.owllabs.com
 cgsjaulupnd.com
@@ -65178,6 +65209,7 @@ clck.edadeal.ru
 clck.fivetuesdays.com
 clck.ru
 clck.yandex.com
+clck.yandex.ru
 clckcloud.com
 clckdm.domclick.ru
 clckmedia.club
@@ -72025,6 +72057,7 @@ counter.websiteout.net
 counter.websitevoice.com
 counter.xxxcool.com
 counter.yadro.ru
+counter.yandex.ru
 counter.zerohedge.com
 counter.zone.ee
 counter1.bravenet.com
@@ -76100,6 +76133,7 @@ cxhhvmkwfh.com
 cxhjeu8kbm3r75.rest
 cxhqpbwmyfskzt.com
 cxhtodgorrq.com
+cxhub.ru
 cxidvoykswqjmt.net
 cxiebfdqydf.com
 cxiegxvvbtmxo.space
@@ -76396,6 +76430,7 @@ cystalonychia.cyou
 cystisolor.com
 cystousbuttery.cfd
 cysumhqvrjvrs.xyz
+cysuo.com
 cytcm.com
 cytdmhahgvmur.fun
 cythat.com
@@ -84777,6 +84812,7 @@ data.meubelen-jonckheere.be
 data.mhb-blue.de
 data.mic.com
 data.micronordic.com
+data.microsoft.com
 data.migration-test5.int.cjmadobe.com
 data.militarykit.com
 data.miller-motte.edu
@@ -94497,6 +94533,7 @@ dou777.com
 douaoocmkytcg.site
 douarinflict.world
 doub.io
+doubao.link
 doubaoapps.com
 doubibackup.com
 doubiyunbackup.com
@@ -98711,6 +98748,7 @@ e.meridiancm.com
 e.merlin.site
 e.metarouter.io
 e.miaoxinqipei.com
+e.mindbox.ru
 e.mrsasharingspace.com
 e.mrtuo.com
 e.muckrack.com
@@ -122429,6 +122467,7 @@ g.meilenstein-akademie.com
 g.merkur.de
 g.mikrobiomberater.de
 g.milftube.mobi
+g.mindbox.ru
 g.minglemobile.com
 g.moomenn.com
 g.msn.com
@@ -130929,6 +130968,7 @@ googleacquisitionmigration.com
 googleadapis.com
 googleadapis.l.google.com
 googleads-cn.com
+googleads.com
 googleads.github.io
 googleadservices-cn.com
 googleadservices.com
@@ -150921,6 +150961,7 @@ iad-06.braze.com
 iad-08.braze.com
 iad.anm.co.uk
 iad.appboy.com
+iad.apple.com
 iadbsntna.com
 iadc.qwapi.com
 iadctest.qwapi.com
@@ -157866,6 +157907,7 @@ insightfulcompanyinsight.com
 insightgrit.com
 insightreporting.net.easyjet.com
 insights-categorizer-noneu.truecaller.com
+insights-collector.gog.com
 insights-collector.newrelic.com
 insights-mxp-cdn.coursecareers.com
 insights-mxp.coursecareers.com
@@ -158315,6 +158357,7 @@ insvrvietnam.com
 inswebt.com
 inswellbathes.com
 inswepttillaea.cyou
+int-azure-api.net
 int-shares.ri.la
 int.actonservice.com
 int.akisinn.info
@@ -169441,6 +169484,7 @@ kdfuli.com
 kdfumeftulzzpp.com
 kdfxyazua.com
 kdg7d.mentor-strategii.pl
+kdgalaxy.com
 kdgjsf.com
 kdh8.com
 kdhgwxwkpbxbf.site
@@ -205897,6 +205941,9 @@ metrika.kontur.ru
 metrika.lookmovie2.to
 metrika.myseldon.com
 metrika.traff.space
+metrika.yandex.com
+metrika.yandex.net
+metrika.yandex.ru
 metrilo.com
 metrisesikhs.com
 metriweb.be
@@ -213927,6 +213974,7 @@ myadsserver.com
 myadstack.net
 myadstats.com
 myadultimpressions.com
+myadx.net
 myaffiliateprogram.com
 myaffiliates.com
 myaffpartners.com
@@ -215371,6 +215419,7 @@ nannot.com
 nannvshuo.com
 nannyamplify.com
 nannyirrationalacquainted.com
+nano.org
 nano.teleservice.su
 nanoadexchange.com
 nanocmos.ac.uk
@@ -224898,6 +224947,7 @@ obs.esnlocco.com
 obs.forseasky.com
 obs.greencolumnblog.com
 obs.jollyoutdoorjogger.com
+obs.mts.ru
 obs.nnm2.ru
 obs.protoroundprince.com
 obs.sd4823.spglobal.com
@@ -237204,6 +237254,7 @@ perf-serving.com
 perf.af.eficads.com
 perf.af.funneldrivers.com
 perf.bblmw.com
+perf.cloud.unity3d.com
 perf.dugout.com
 perf.hsforms.com
 perf.mouser.com
@@ -244114,6 +244165,7 @@ prd-collector-anon.ex.co
 prd-collector-anon.playbuzz.com
 prd-collector-platform.ex.co
 prd-hometv-live-open.spectar.tv
+prd-lender.cdp.internal.unity3d.com
 prd-priconne-redive.akamaized.net
 prd.innopage.com
 prd1.personalization.centech.glulive.com
@@ -250560,6 +250612,7 @@ qianrenge.com
 qiantianchayuan.com
 qiantubao.asia
 qianwenai.com
+qianwenaiapi.com
 qianyan.love
 qianying208.com
 qiaofu.shop
@@ -257223,6 +257276,7 @@ regnicmow.xyz
 regnumyelp.digital
 regott.com
 regpole.com
+regprivate.ru
 regrantsemiorb.help
 regressbocce.qpon
 regretfactor.com
@@ -265956,6 +266010,7 @@ s.miahealth.no
 s.microprose.com
 s.midnightanytimeblinds.com.au
 s.mikbaken.com
+s.mindbox.ru
 s.mississauga.com
 s.mknns.click
 s.moneytalk.nl
@@ -321657,6 +321712,7 @@ target.mirtesen.ru
 target.mixi.media
 target.monaco.pwc.fr
 target.mtu-solutions.com
+target.my.com
 target.myhealthtoolkit.com
 target.myparliament.com
 target.nationwide.com
@@ -321797,6 +321853,7 @@ target.virginmoney.com.au
 target.visitandorra.com
 target.visitsingapore.com
 target.vivid.com
+target.vk.ru
 target.vodafone.es
 target.volkswagenfinancialservices.nl
 target.vr-bankenportal.de
@@ -323803,6 +323860,7 @@ tencableplug.com
 tencentadx.com
 tencentcc.com
 tencentcloudapimarket.com
+tencentcloudmaas.com
 tencentmiying.com
 tencentpic.com
 tenchesjingly.shop
@@ -326831,7 +326889,10 @@ tiktok.tray.com.br
 tiktok.us
 tiktokcdn-eu.com
 tiktokcdn-us.com
+tiktokcdn-us.com.edgesuite.net
 tiktokcdn.com
+tiktokcdn.com.akamaized.net
+tiktokcdn.com.edgesuite.net
 tiktokcdn1.xyz
 tiktokcy1.com
 tiktokd.net
@@ -326841,9 +326902,14 @@ tiktokglobalshopv.com
 tiktokminis.us
 tiktokmusic.app
 tiktokpangle.us
+tiktokshop.com
+tiktokstaticb.com
 tiktokv.com
+tiktokv.com.edgekey.net
+tiktokv.com.edgesuite.net
 tiktokv.eu
 tiktokv.us
+tiktokvapp.com
 tiktokw.eu
 tiktokw.us
 tiku.io
@@ -333848,6 +333914,7 @@ tracker.mrpfd.com
 tracker.mspy.com
 tracker.mtrtb.com
 tracker.multisearch.io
+tracker.my.com
 tracker.myth.dev
 tracker.mywaifu.best
 tracker.myyschool.xyz
@@ -347963,6 +348030,7 @@ utnwxhjv.xyz
 utokapa.com
 utop.ir
 utopclick.com
+utopia.cool
 utopiaband.net
 utopianpal.com
 utopicmobile.com
@@ -359933,6 +360001,7 @@ webuysupplystore.mooo.com
 webvdelpqtncq.website
 webvideomarketing.ru
 webvisor.com
+webvisor.org
 webvisor.ru
 webvitals.luxnet.ua
 webwap.org
@@ -375785,6 +375854,7 @@ yanchtukpxojq.space
 yanchw.fiyo.de
 yande.re
 yandex-bank.net
+yandex-metrica.ru
 yandex-team.com
 yandex-team.ru
 yandex.31vaktiamp.pp.ua
@@ -375853,6 +375923,7 @@ yanglaopt.net
 yangliq.com
 yangliu.ink
 yangniupiju.com
+yango-ads.com
 yango-b2b.com
 yango-team.com
 yango-tech.com
@@ -378260,6 +378331,7 @@ youboranqs02.com
 youboy.com
 youcandrawanything.com
 youcanoptout.com
+youdaoads.com
 youdatingrealm.com
 youdatlng.com
 youdenparuras.com
@@ -379238,6 +379310,7 @@ yslvynerwkdls.com
 yslyulaumwaaoq.xyz
 ysm.ezprice.net
 ysm.hauchi.com.tw
+ysm.yahoo.com
 ysmale.com
 ysmany.com
 ysmass.com
